@@ -1,0 +1,40 @@
+$date
+	Thu Oct  9 16:40:12 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_comparator $end
+$var wire 1 ! a_lt_b $end
+$var wire 1 " a_gt_b $end
+$var wire 1 # a_eq_b $end
+$var reg 4 $ a_fmtd [3:0] $end
+$var reg 1 % a_signed $end
+$var reg 4 & b_fmtd [3:0] $end
+$var reg 1 ' b_signed $end
+$scope module uut $end
+$var wire 4 ( a_fmtd [3:0] $end
+$var wire 1 % a_signed $end
+$var wire 4 ) b_fmtd [3:0] $end
+$var wire 1 ' b_signed $end
+$var reg 1 # a_eq_b $end
+$var reg 1 " a_gt_b $end
+$var reg 1 ! a_lt_b $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#60000
+$dumpvars
+b1101 )
+b1101 (
+1'
+b1101 &
+1%
+b1101 $
+1#
+0"
+0!
+$end

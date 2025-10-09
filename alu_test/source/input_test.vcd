@@ -1,0 +1,40 @@
+$date
+	Thu Oct  9 15:47:49 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ns
+$end
+$scope module test $end
+$var wire 4 ! b_fmtd [3:0] $end
+$var wire 4 " a_fmtd [3:0] $end
+$var reg 4 # a [3:0] $end
+$var reg 1 $ a_signed $end
+$var reg 4 % b [3:0] $end
+$var reg 1 & b_signed $end
+$scope module uut $end
+$var wire 4 ' a [3:0] $end
+$var wire 1 $ a_signed $end
+$var wire 4 ( b [3:0] $end
+$var wire 1 & b_signed $end
+$var reg 4 ) a_fmtd [3:0] $end
+$var reg 4 * b_fmtd [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#160
+$dumpvars
+b1111 *
+b10 )
+b1 (
+b10 '
+1&
+b1 %
+0$
+b10 #
+b10 "
+b1111 !
+$end
+#460
