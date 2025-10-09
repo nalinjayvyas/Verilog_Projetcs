@@ -1,0 +1,182 @@
+* XSpice netlist created from SPICE and liberty sources by spi2xspice.py
+*SPICE netlist created from BLIF module alu by blif2BSpice
+.subckt alu a_vdd a_gnd a_op_code a_a_0_ a_a_1_ a_a_2_ a_a_3_ a_b_0_ a_b_1_ a_b_2_ a_b_3_ a_a_signed a_b_signed a_overflow a_alu_out_0_ a_alu_out_1_ a_alu_out_2_ a_alu_out_3_
+AINVX1_1 [adder_inst.b_fmtd_3_] _16_ d_lut_INVX1
+AINVX2_1 [a_fmtd_2_] _17_ d_lut_INVX2
+AOAI22X1_1 [_16_ a_fmtd_3_ _17_ adder_inst.b_fmtd_2_] _18_ d_lut_OAI22X1
+AINVX2_2 [a_fmtd_3_] _19_ d_lut_INVX2
+AINVX1_2 [adder_inst.b_fmtd_2_] _20_ d_lut_INVX1
+AOAI22X1_2 [_19_ adder_inst.b_fmtd_3_ a_fmtd_2_ _20_] _21_ d_lut_OAI22X1
+ANOR2X1_1 [_18_ _21_] _22_ d_lut_NOR2X1
+AXOR2X1_1 [a_fmtd_1_ adder_inst.b_fmtd_1_] _23_ d_lut_XOR2X1
+AXOR2X1_2 [a_fmtd_0_ adder_inst.b_fmtd_0_] _24_ d_lut_XOR2X1
+ANOR2X1_2 [_23_ _24_] _25_ d_lut_NOR2X1
+ANAND2X1_1 [_22_ _25_] _26_ d_lut_NAND2X1
+AINVX1_3 [_26_] a_eq_b d_lut_INVX1
+ANAND2X1_2 [adder_inst.b_fmtd_3_ b_signed] _27_ d_lut_NAND2X1
+AINVX1_4 [_27_] _28_ d_lut_INVX1
+ANOR2X1_3 [_28_ _26_] _29_ d_lut_NOR2X1
+AAOI22X1_1 [_19_ adder_inst.b_fmtd_3_ a_fmtd_2_ _20_] _30_ d_lut_AOI22X1
+AINVX1_5 [a_fmtd_1_] _31_ d_lut_INVX1
+ANAND2X1_3 [adder_inst.b_fmtd_1_ _31_] _32_ d_lut_NAND2X1
+AINVX1_6 [a_fmtd_0_] _33_ d_lut_INVX1
+ANAND2X1_4 [adder_inst.b_fmtd_0_ _33_] _34_ d_lut_NAND2X1
+ANOR2X1_4 [adder_inst.b_fmtd_1_ _31_] _35_ d_lut_NOR2X1
+AAOI21X1_1 [_32_ _34_ _35_] _36_ d_lut_AOI21X1
+AOAI21X1_1 [_36_ _21_ _30_] _37_ d_lut_OAI21X1
+ANOR2X1_5 [adder_inst.b_fmtd_3_ _19_] _38_ d_lut_NOR2X1
+ANAND2X1_5 [b_signed a_signed] _39_ d_lut_NAND2X1
+ANOR2X1_6 [_39_ _38_] _40_ d_lut_NOR2X1
+ANAND3X1_1 [_40_ _37_ _26_] _41_ d_lut_NAND3X1
+AAOI22X1_2 [_16_ a_fmtd_3_ _17_ adder_inst.b_fmtd_2_] _42_ d_lut_AOI22X1
+ANAND2X1_6 [_30_ _42_] _43_ d_lut_NAND2X1
+ANOR2X1_7 [_36_ _43_] _44_ d_lut_NOR2X1
+ANAND2X1_7 [adder_inst.b_fmtd_3_ _19_] _45_ d_lut_NAND2X1
+ANOR2X1_8 [adder_inst.b_fmtd_2_ _17_] _46_ d_lut_NOR2X1
+AAOI21X1_2 [_45_ _46_ _38_] _47_ d_lut_AOI21X1
+ANAND2X1_8 [_27_ _47_] _48_ d_lut_NAND2X1
+AOAI21X1_2 [a_fmtd_3_ b_signed a_signed] _49_ d_lut_OAI21X1
+AOAI21X1_3 [_44_ _48_ _49_] _50_ d_lut_OAI21X1
+AAOI21X1_3 [_50_ _41_ _29_] a_gt_b d_lut_AOI21X1
+AAND2X2_1 [_47_ _27_] _51_ d_lut_AND2X2
+AOAI21X1_4 [_43_ _36_ _51_] _52_ d_lut_OAI21X1
+AAOI22X1_3 [_37_ _40_ _52_ _49_] a_lt_b d_lut_AOI22X1
+AINVX1_7 [b_1_] _53_ d_lut_INVX1
+AAND2X2_2 [b_0_ b_1_] _54_ d_lut_AND2X2
+AOAI21X1_5 [b_0_ b_1_ b_signed] _55_ d_lut_OAI21X1
+AOAI22X1_3 [b_signed _53_ _54_ _55_] adder_inst.b_fmtd_1_ d_lut_OAI22X1
+AXNOR2X1_1 [_55_ b_2_] adder_inst.b_fmtd_2_ d_lut_XNOR2X1
+ANAND2X1_9 [b_signed b_2_] _56_ d_lut_NAND2X1
+ANAND3X1_2 [b_3_ _56_ _55_] _57_ d_lut_NAND3X1
+AINVX1_8 [b_3_] _58_ d_lut_INVX1
+ANAND2X1_10 [_56_ _55_] _59_ d_lut_NAND2X1
+ANAND2X1_11 [_58_ _59_] _60_ d_lut_NAND2X1
+ANAND2X1_12 [_57_ _60_] adder_inst.b_fmtd_3_ d_lut_NAND2X1
+AINVX1_9 [a_1_] _61_ d_lut_INVX1
+AAND2X2_3 [a_0_ a_1_] _62_ d_lut_AND2X2
+AOAI21X1_6 [a_0_ a_1_ a_signed] _63_ d_lut_OAI21X1
+AOAI22X1_4 [a_signed _61_ _62_ _63_] a_fmtd_1_ d_lut_OAI22X1
+AXNOR2X1_2 [_63_ a_2_] a_fmtd_2_ d_lut_XNOR2X1
+ANAND2X1_13 [a_signed a_2_] _64_ d_lut_NAND2X1
+ANAND3X1_3 [a_3_ _64_ _63_] _65_ d_lut_NAND3X1
+AINVX1_10 [a_3_] _66_ d_lut_INVX1
+ANAND2X1_14 [_64_ _63_] _67_ d_lut_NAND2X1
+ANAND2X1_15 [_66_ _67_] _68_ d_lut_NAND2X1
+ANAND2X1_16 [_65_ _68_] a_fmtd_3_ d_lut_NAND2X1
+ABUFX4_1 [b_0_] adder_inst.b_fmtd_0_ d_lut_BUFX4
+ABUFX4_2 [a_0_] a_fmtd_0_ d_lut_BUFX4
+AINVX1_11 [adder_inst.full_sum_0_] _69_ d_lut_INVX1
+ANOR2X1_9 [op_code _69_] _0__0_ d_lut_NOR2X1
+AINVX1_12 [adder_inst.full_sum_1_] _70_ d_lut_INVX1
+ANAND2X1_17 [op_code a_eq_b] _71_ d_lut_NAND2X1
+AOAI21X1_7 [_70_ op_code _71_] _0__1_ d_lut_OAI21X1
+AINVX1_13 [adder_inst.full_sum_2_] _72_ d_lut_INVX1
+ANAND2X1_18 [op_code a_lt_b] _73_ d_lut_NAND2X1
+AOAI21X1_8 [_72_ op_code _73_] _0__2_ d_lut_OAI21X1
+AINVX1_14 [adder_inst.full_sum_3_] _74_ d_lut_INVX1
+ANAND2X1_19 [op_code a_gt_b] _75_ d_lut_NAND2X1
+AOAI21X1_9 [_74_ op_code _75_] _0__3_ d_lut_OAI21X1
+ABUFX2_1 [_0__0_] alu_out_0_ d_lut_BUFX2
+ABUFX2_2 [_0__1_] alu_out_1_ d_lut_BUFX2
+ABUFX2_3 [_0__2_] alu_out_2_ d_lut_BUFX2
+ABUFX2_4 [_0__3_] alu_out_3_ d_lut_BUFX2
+ABUFX2_5 [_1_] overflow d_lut_BUFX2
+AAND2X2_4 [adder_inst.b_fmtd_2_ a_fmtd_2_] _2_ d_lut_AND2X2
+ANAND2X1_20 [adder_inst.b_fmtd_1_ a_fmtd_1_] _3_ d_lut_NAND2X1
+ANAND2X1_21 [adder_inst.b_fmtd_0_ a_fmtd_0_] _4_ d_lut_NAND2X1
+ANOR2X1_10 [adder_inst.b_fmtd_1_ a_fmtd_1_] _5_ d_lut_NOR2X1
+AOAI21X1_10 [_5_ _4_ _3_] _6_ d_lut_OAI21X1
+AOR2X2_1 [adder_inst.b_fmtd_2_ a_fmtd_2_] _7_ d_lut_OR2X2
+AAOI21X1_4 [_7_ _6_ _2_] _8_ d_lut_AOI21X1
+ANOR2X1_11 [adder_inst.b_fmtd_3_ a_fmtd_3_] _9_ d_lut_NOR2X1
+AINVX1_15 [_9_] _10_ d_lut_INVX1
+ANAND2X1_22 [adder_inst.b_fmtd_3_ a_fmtd_3_] _11_ d_lut_NAND2X1
+AAND2X2_5 [_10_ _11_] _12_ d_lut_AND2X2
+AXNOR2X1_3 [_8_ _12_] adder_inst.full_sum_3_ d_lut_XNOR2X1
+AMUX2X1_1 [_11_ _10_ _8_] _1_ d_lut_MUX2X1
+AXOR2X1_3 [adder_inst.b_fmtd_1_ a_fmtd_1_] _13_ d_lut_XOR2X1
+AXNOR2X1_4 [_13_ _4_] adder_inst.full_sum_1_ d_lut_XNOR2X1
+ANAND2X1_23 [adder_inst.b_fmtd_2_ a_fmtd_2_] _14_ d_lut_NAND2X1
+ANAND2X1_24 [_14_ _7_] _15_ d_lut_NAND2X1
+AXNOR2X1_5 [_6_ _15_] adder_inst.full_sum_2_ d_lut_XNOR2X1
+AXOR2X1_4 [adder_inst.b_fmtd_0_ a_fmtd_0_] adder_inst.full_sum_0_ d_lut_XOR2X1
+ABUFX2_6 [gnd] adder_inst.full_sum_4_ d_lut_BUFX2
+
+.model todig_1v8 adc_bridge(in_high=1.2 in_low=0.6 rise_delay=1n fall_delay=1n)
+.model toana_1v8 dac_bridge(out_high=1.8 out_low=0)
+
+.model ddflop d_dff(ic=0 rise_delay=100p fall_delay=100p)
+.model dzero d_pulldown(load=500f)
+.model done d_pullup(load=500f)
+
+AA2D1 [a_vdd] [vdd] todig_1v8
+AA2D2 [a_gnd] [gnd] todig_1v8
+AA2D3 [a_op_code] [op_code] todig_1v8
+AA2D4 [a_a_0_] [a_0_] todig_1v8
+AA2D5 [a_a_1_] [a_1_] todig_1v8
+AA2D6 [a_a_2_] [a_2_] todig_1v8
+AA2D7 [a_a_3_] [a_3_] todig_1v8
+AA2D8 [a_b_0_] [b_0_] todig_1v8
+AA2D9 [a_b_1_] [b_1_] todig_1v8
+AA2D10 [a_b_2_] [b_2_] todig_1v8
+AA2D11 [a_b_3_] [b_3_] todig_1v8
+AA2D12 [a_a_signed] [a_signed] todig_1v8
+AA2D13 [a_b_signed] [b_signed] todig_1v8
+AD2A1 [overflow] [a_overflow] toana_1v8
+AD2A2 [alu_out_0_] [a_alu_out_0_] toana_1v8
+AD2A3 [alu_out_1_] [a_alu_out_1_] toana_1v8
+AD2A4 [alu_out_2_] [a_alu_out_2_] toana_1v8
+AD2A5 [alu_out_3_] [a_alu_out_3_] toana_1v8
+
+.ends alu
+ 
+
+* INVX1 (!A)
+.model d_lut_INVX1 d_lut (rise_delay=100p fall_delay=100p input_load=500f
++ table_values "10")
+* INVX2 (!A)
+.model d_lut_INVX2 d_lut (rise_delay=100p fall_delay=100p input_load=500f
++ table_values "10")
+* OAI22X1 (!((A+B) (C+D)))
+.model d_lut_OAI22X1 d_lut (rise_delay=100p fall_delay=100p input_load=500f
++ table_values "1111100010001000")
+* NOR2X1 (!(A+B))
+.model d_lut_NOR2X1 d_lut (rise_delay=100p fall_delay=100p input_load=500f
++ table_values "1000")
+* XOR2X1 (A^B)
+.model d_lut_XOR2X1 d_lut (rise_delay=100p fall_delay=100p input_load=500f
++ table_values "0110")
+* NAND2X1 (!(A B))
+.model d_lut_NAND2X1 d_lut (rise_delay=100p fall_delay=100p input_load=500f
++ table_values "1110")
+* AOI22X1 (!((A B)+(C D)))
+.model d_lut_AOI22X1 d_lut (rise_delay=100p fall_delay=100p input_load=500f
++ table_values "1110111011100000")
+* AOI21X1 (!((A B)+C))
+.model d_lut_AOI21X1 d_lut (rise_delay=100p fall_delay=100p input_load=500f
++ table_values "11100000")
+* OAI21X1 (!((A+B) C))
+.model d_lut_OAI21X1 d_lut (rise_delay=100p fall_delay=100p input_load=500f
++ table_values "11111000")
+* NAND3X1 (!((A B) C))
+.model d_lut_NAND3X1 d_lut (rise_delay=100p fall_delay=100p input_load=500f
++ table_values "11111110")
+* AND2X2 (A B)
+.model d_lut_AND2X2 d_lut (rise_delay=100p fall_delay=100p input_load=500f
++ table_values "0001")
+* XNOR2X1 (!(A^B))
+.model d_lut_XNOR2X1 d_lut (rise_delay=100p fall_delay=100p input_load=500f
++ table_values "1001")
+* BUFX4 A
+.model d_lut_BUFX4 d_lut (rise_delay=100p fall_delay=100p input_load=500f
++ table_values "01")
+* BUFX2 A
+.model d_lut_BUFX2 d_lut (rise_delay=100p fall_delay=100p input_load=500f
++ table_values "01")
+* OR2X2 (A+B)
+.model d_lut_OR2X2 d_lut (rise_delay=100p fall_delay=100p input_load=500f
++ table_values "0111")
+* MUX2X1 (!((S A) + (!S B)))
+.model d_lut_MUX2X1 d_lut (rise_delay=100p fall_delay=100p input_load=500f
++ table_values "11001010")
+.end

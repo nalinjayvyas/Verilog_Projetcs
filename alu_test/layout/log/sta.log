@@ -1,0 +1,31 @@
+Qflow static timing analysis logfile created on Thu Oct 9 18:20:08 IST 2025
+Creating OpenSTA input file alu.conf
+Running OpenSTA static timing analysis
+sta  alu.conf
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning: /usr/share/qflow/tech/osu018/osu018_stdcells.lib, line 8 library osu018_stdcells already exists.
+Warning: alu.sdc, 1 port 'clock' not found.
+Warning: There are 11 input ports missing set_input_delay.
+Warning: There are 5 output ports missing set_output_delay.
+Warning: There are 5 unconstrained endpoints.
+                                                          Not   
+Check type                        Total    Annotated   Annotated
+----------------------------------------------------------------
+----------------------------------------------------------------
+                                      0           0           0
+                                                          Not   
+Delay type                        Total    Annotated   Annotated
+----------------------------------------------------------------
+cell arcs                           207           0         207
+internal net arcs                   168           0         168
+net arcs from primary inputs         38           0          38
+net arcs to primary outputs           5           0           5
+----------------------------------------------------------------
+                                    418           0         418
+No paths found.
+Saving command history

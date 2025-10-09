@@ -1,0 +1,725 @@
+VERSION 5.6 ;
+NAMESCASESENSITIVE ON ;
+DIVIDERCHAR "/" ;
+BUSBITCHARS "<>" ;
+DESIGN alu ;
+UNITS DISTANCE MICRONS 100 ;
+
+DIEAREA ( -320 -300 ) ( 6480 5300 ) ;
+
+TRACKS Y -300 DO 57 STEP 100 LAYER metal1 ;
+TRACKS X -320.0 DO 86 STEP 80 LAYER metal2 ;
+TRACKS Y -300 DO 57 STEP 100 LAYER metal3 ;
+TRACKS X -320.0 DO 86 STEP 80 LAYER metal4 ;
+TRACKS Y -300 DO 57 STEP 100 LAYER metal5 ;
+TRACKS X -320.0 DO 43 STEP 160 LAYER metal6 ;
+
+VIAS 5 ;
+- viagen21_post
++ RECT metal1 ( -80 -20 ) ( 80 20 )
++ RECT metal2 ( -80 -20 ) ( 80 20 )
++ RECT via ( -45 -10 ) ( -25 10 )
++ RECT via ( 25 -10 ) ( 45 10 ) ;
+- viagen32_post
++ RECT metal3 ( -80 -20 ) ( 80 20 )
++ RECT metal2 ( -80 -20 ) ( 80 20 )
++ RECT via2 ( -45 -10 ) ( -25 10 )
++ RECT via2 ( 25 -10 ) ( 45 10 ) ;
+- viagen43_post
++ RECT metal3 ( -80 -20 ) ( 80 20 )
++ RECT metal4 ( -80 -20 ) ( 80 20 )
++ RECT via3 ( -50 -10 ) ( -30 10 )
++ RECT via3 ( 30 -10 ) ( 50 10 ) ;
+- viagen54_post
++ RECT metal5 ( -80 -20 ) ( 80 20 )
++ RECT metal4 ( -80 -20 ) ( 80 20 )
++ RECT via4 ( -45 -10 ) ( -25 10 )
++ RECT via4 ( 25 -10 ) ( 45 10 ) ;
+- viagen65_post
++ RECT metal5 ( -80 -25 ) ( 80 25 )
++ RECT metal6 ( -80 -25 ) ( 80 25 )
++ RECT via5 ( -65 -15 ) ( -35 15 )
++ RECT via5 ( 35 -15 ) ( 65 15 ) ;
+END VIAS
+
+COMPONENTS 124 ;
+- INVX1_10 INVX1 + PLACED ( 40 50 ) FS ;
+- NAND2X1_15 NAND2X1 + PLACED ( 200 50 ) FS ;
+- NAND2X1_14 NAND2X1 + PLACED ( 440 50 ) S ;
+- NAND3X1_3 NAND3X1 + PLACED ( 680 50 ) FS ;
+- NAND2X1_16 NAND2X1 + PLACED ( 1000 50 ) FS ;
+- NOR2X1_6 NOR2X1 + PLACED ( 1240 50 ) FS ;
+- NOR2X1_5 NOR2X1 + PLACED ( 1480 50 ) FS ;
+- FILL_0_0_0 FILL + PLACED ( 1720 50 ) S ;
+- FILL_0_0_1 FILL + PLACED ( 1800 50 ) S ;
+- AOI21X1_2 AOI21X1 + PLACED ( 1880 50 ) S ;
+- NAND2X1_7 NAND2X1 + PLACED ( 2200 50 ) S ;
+- INVX2_2 INVX2 + PLACED ( 2440 50 ) S ;
+- NAND2X1_2 NAND2X1 + PLACED ( 2600 50 ) S ;
+- NAND2X1_8 NAND2X1 + PLACED ( 2840 50 ) FS ;
+- AND2X2_1 AND2X2 + PLACED ( 3080 50 ) FS ;
+- NOR2X1_11 NOR2X1 + PLACED ( 3400 50 ) S ;
+- NAND2X1_22 NAND2X1 + PLACED ( 3640 50 ) FS ;
+- INVX1_4 INVX1 + PLACED ( 3880 50 ) FS ;
+- INVX1_15 INVX1 + PLACED ( 4040 50 ) FS ;
+- BUFX2_5 BUFX2 + PLACED ( 4200 50 ) S ;
+- FILL_0_1_0 FILL + PLACED ( 4440 50 ) S ;
+- FILL_0_1_1 FILL + PLACED ( 4520 50 ) S ;
+- MUX2X1_1 MUX2X1 + PLACED ( 4600 50 ) S ;
+- AND2X2_5 AND2X2 + PLACED ( 5080 50 ) FS ;
+- XNOR2X1_3 XNOR2X1 + PLACED ( 5400 50 ) S ;
+- INVX1_14 INVX1 + PLACED ( 5960 50 ) S ;
+- FILL_1_1 FILL + PLACED ( 6120 50 ) S ;
+- NAND2X1_13 NAND2X1 + PLACED ( 40 1050 ) N ;
+- XNOR2X1_2 XNOR2X1 + PLACED ( 280 1050 ) FN ;
+- NAND2X1_5 NAND2X1 + PLACED ( 840 1050 ) FN ;
+- OAI21X1_2 OAI21X1 + PLACED ( 1080 1050 ) FN ;
+- NAND2X1_6 NAND2X1 + PLACED ( 1400 1050 ) FN ;
+- FILL_1_0_0 FILL + PLACED ( 1640 1050 ) N ;
+- FILL_1_0_1 FILL + PLACED ( 1720 1050 ) N ;
+- AOI22X1_1 AOI22X1 + PLACED ( 1800 1050 ) N ;
+- OAI22X1_2 OAI22X1 + PLACED ( 2200 1050 ) FN ;
+- OAI21X1_1 OAI21X1 + PLACED ( 2600 1050 ) FN ;
+- NOR2X1_7 NOR2X1 + PLACED ( 2920 1050 ) N ;
+- OAI21X1_4 OAI21X1 + PLACED ( 3160 1050 ) N ;
+- OAI21X1_3 OAI21X1 + PLACED ( 3480 1050 ) N ;
+- AOI22X1_3 AOI22X1 + PLACED ( 3800 1050 ) FN ;
+- FILL_1_1_0 FILL + PLACED ( 4200 1050 ) N ;
+- FILL_1_1_1 FILL + PLACED ( 4280 1050 ) N ;
+- NAND3X1_1 NAND3X1 + PLACED ( 4360 1050 ) N ;
+- NOR2X1_3 NOR2X1 + PLACED ( 4680 1050 ) N ;
+- AOI21X1_3 AOI21X1 + PLACED ( 4920 1050 ) N ;
+- NAND2X1_19 NAND2X1 + PLACED ( 5240 1050 ) FN ;
+- NAND2X1_18 NAND2X1 + PLACED ( 5480 1050 ) FN ;
+- OAI21X1_9 OAI21X1 + PLACED ( 5720 1050 ) N ;
+- FILL_2_1 FILL + PLACED ( 6040 1050 ) N ;
+- FILL_2_2 FILL + PLACED ( 6120 1050 ) N ;
+- OAI21X1_6 OAI21X1 + PLACED ( 40 2050 ) FS ;
+- INVX1_9 INVX1 + PLACED ( 360 2050 ) FS ;
+- OAI22X1_4 OAI22X1 + PLACED ( 520 2050 ) S ;
+- INVX1_1 INVX1 + PLACED ( 920 2050 ) FS ;
+- AOI22X1_2 AOI22X1 + PLACED ( 1080 2050 ) FS ;
+- INVX2_1 INVX2 + PLACED ( 1480 2050 ) S ;
+- FILL_2_0_0 FILL + PLACED ( 1640 2050 ) FS ;
+- FILL_2_0_1 FILL + PLACED ( 1720 2050 ) FS ;
+- INVX1_2 INVX1 + PLACED ( 1800 2050 ) FS ;
+- NOR2X1_8 NOR2X1 + PLACED ( 1960 2050 ) S ;
+- OAI22X1_1 OAI22X1 + PLACED ( 2200 2050 ) S ;
+- NOR2X1_1 NOR2X1 + PLACED ( 2600 2050 ) FS ;
+- NAND2X1_1 NAND2X1 + PLACED ( 2840 2050 ) FS ;
+- NOR2X1_2 NOR2X1 + PLACED ( 3080 2050 ) FS ;
+- AND2X2_4 AND2X2 + PLACED ( 3320 2050 ) FS ;
+- NAND2X1_23 NAND2X1 + PLACED ( 3640 2050 ) FS ;
+- OR2X2_1 OR2X2 + PLACED ( 3880 2050 ) FS ;
+- NAND2X1_24 NAND2X1 + PLACED ( 4200 2050 ) FS ;
+- FILL_2_1_0 FILL + PLACED ( 4440 2050 ) FS ;
+- FILL_2_1_1 FILL + PLACED ( 4520 2050 ) FS ;
+- AOI21X1_4 AOI21X1 + PLACED ( 4600 2050 ) FS ;
+- XNOR2X1_5 XNOR2X1 + PLACED ( 4920 2050 ) S ;
+- INVX1_13 INVX1 + PLACED ( 5480 2050 ) FS ;
+- OAI21X1_8 OAI21X1 + PLACED ( 5640 2050 ) FS ;
+- BUFX2_3 BUFX2 + PLACED ( 5960 2050 ) FS ;
+- AND2X2_3 AND2X2 + PLACED ( 40 3050 ) N ;
+- NAND2X1_12 NAND2X1 + PLACED ( 360 3050 ) FN ;
+- BUFX4_2 BUFX4 + PLACED ( 600 3050 ) N ;
+- XNOR2X1_1 XNOR2X1 + PLACED ( 920 3050 ) FN ;
+- INVX1_6 INVX1 + PLACED ( 1480 3050 ) N ;
+- FILL_3_0_0 FILL + PLACED ( 1640 3050 ) FN ;
+- FILL_3_0_1 FILL + PLACED ( 1720 3050 ) FN ;
+- NAND2X1_4 NAND2X1 + PLACED ( 1800 3050 ) FN ;
+- AOI21X1_1 AOI21X1 + PLACED ( 2040 3050 ) N ;
+- NOR2X1_4 NOR2X1 + PLACED ( 2360 3050 ) N ;
+- NAND2X1_3 NAND2X1 + PLACED ( 2600 3050 ) FN ;
+- INVX1_5 INVX1 + PLACED ( 2840 3050 ) FN ;
+- XOR2X1_1 XOR2X1 + PLACED ( 3000 3050 ) FN ;
+- XOR2X1_2 XOR2X1 + PLACED ( 3560 3050 ) N ;
+- FILL_3_1_0 FILL + PLACED ( 4120 3050 ) FN ;
+- FILL_3_1_1 FILL + PLACED ( 4200 3050 ) FN ;
+- XOR2X1_4 XOR2X1 + PLACED ( 4280 3050 ) FN ;
+- INVX1_3 INVX1 + PLACED ( 4840 3050 ) N ;
+- INVX1_11 INVX1 + PLACED ( 5000 3050 ) N ;
+- NOR2X1_9 NOR2X1 + PLACED ( 5160 3050 ) FN ;
+- NAND2X1_17 NAND2X1 + PLACED ( 5400 3050 ) FN ;
+- BUFX2_1 BUFX2 + PLACED ( 5640 3050 ) N ;
+- BUFX2_4 BUFX2 + PLACED ( 5880 3050 ) N ;
+- FILL_4_1 FILL + PLACED ( 6120 3050 ) N ;
+- INVX1_8 INVX1 + PLACED ( 40 4050 ) FS ;
+- NAND2X1_11 NAND2X1 + PLACED ( 200 4050 ) FS ;
+- NAND3X1_2 NAND3X1 + PLACED ( 440 4050 ) FS ;
+- NAND2X1_10 NAND2X1 + PLACED ( 760 4050 ) S ;
+- NAND2X1_9 NAND2X1 + PLACED ( 1000 4050 ) S ;
+- OAI21X1_5 OAI21X1 + PLACED ( 1240 4050 ) S ;
+- INVX1_7 INVX1 + PLACED ( 1560 4050 ) FS ;
+- FILL_4_0_0 FILL + PLACED ( 1720 4050 ) FS ;
+- FILL_4_0_1 FILL + PLACED ( 1800 4050 ) FS ;
+- OAI22X1_3 OAI22X1 + PLACED ( 1880 4050 ) FS ;
+- AND2X2_2 AND2X2 + PLACED ( 2280 4050 ) S ;
+- BUFX4_1 BUFX4 + PLACED ( 2600 4050 ) FS ;
+- XOR2X1_3 XOR2X1 + PLACED ( 2920 4050 ) S ;
+- NOR2X1_10 NOR2X1 + PLACED ( 3480 4050 ) S ;
+- NAND2X1_20 NAND2X1 + PLACED ( 3720 4050 ) FS ;
+- OAI21X1_10 OAI21X1 + PLACED ( 3960 4050 ) S ;
+- FILL_4_1_0 FILL + PLACED ( 4280 4050 ) S ;
+- FILL_4_1_1 FILL + PLACED ( 4360 4050 ) S ;
+- NAND2X1_21 NAND2X1 + PLACED ( 4440 4050 ) S ;
+- XNOR2X1_4 XNOR2X1 + PLACED ( 4680 4050 ) S ;
+- INVX1_12 INVX1 + PLACED ( 5240 4050 ) FS ;
+- OAI21X1_7 OAI21X1 + PLACED ( 5400 4050 ) FS ;
+- BUFX2_2 BUFX2 + PLACED ( 5720 4050 ) FS ;
+- BUFX2_6 BUFX2 + PLACED ( 5960 4050 ) FS ;
+END COMPONENTS
+
+PINS 18 ;
+- vdd + NET vdd
+  + LAYER metal6 ( -80 -40 ) ( 80 40 )
+  + PLACED ( 1760 -260 ) N ;
+- gnd + NET gnd
+  + LAYER metal6 ( -80 -40 ) ( 80 40 )
+  + PLACED ( 4320 -260 ) N ;
+- op_code + NET op_code
+  + LAYER metal2 ( -15 -15 ) ( 15 15 )
+  + PLACED ( 5520 5300 ) N ;
+- a[0] + NET a[0]
+  + LAYER metal3 ( -15 -15 ) ( 15 15 )
+  + PLACED ( -240 3400 ) N ;
+- a[1] + NET a[1]
+  + LAYER metal3 ( -15 -15 ) ( 15 15 )
+  + PLACED ( -240 2600 ) N ;
+- a[2] + NET a[2]
+  + LAYER metal3 ( -15 -15 ) ( 15 15 )
+  + PLACED ( -240 1600 ) N ;
+- a[3] + NET a[3]
+  + LAYER metal3 ( -15 -15 ) ( 15 15 )
+  + PLACED ( -240 500 ) N ;
+- b[0] + NET b[0]
+  + LAYER metal2 ( -15 -15 ) ( 15 15 )
+  + PLACED ( 1520 5300 ) N ;
+- b[1] + NET b[1]
+  + LAYER metal2 ( -15 -15 ) ( 15 15 )
+  + PLACED ( 1920 5300 ) N ;
+- b[2] + NET b[2]
+  + LAYER metal2 ( -15 -15 ) ( 15 15 )
+  + PLACED ( 1120 5300 ) N ;
+- b[3] + NET b[3]
+  + LAYER metal3 ( -15 -15 ) ( 15 15 )
+  + PLACED ( -240 4500 ) N ;
+- a_signed + NET a_signed
+  + LAYER metal3 ( -15 -15 ) ( 15 15 )
+  + PLACED ( -240 1400 ) N ;
+- b_signed + NET b_signed
+  + LAYER metal2 ( -15 -15 ) ( 15 15 )
+  + PLACED ( 1280 5300 ) N ;
+- overflow + NET overflow
+  + LAYER metal2 ( -15 -15 ) ( 15 15 )
+  + PLACED ( 4480 -200 ) N ;
+- alu_out[0] + NET alu_out[0]
+  + LAYER metal3 ( -15 -15 ) ( 15 15 )
+  + PLACED ( 6480 3700 ) N ;
+- alu_out[1] + NET alu_out[1]
+  + LAYER metal2 ( -15 -15 ) ( 15 15 )
+  + PLACED ( 5840 5300 ) N ;
+- alu_out[2] + NET alu_out[2]
+  + LAYER metal3 ( -15 -15 ) ( 15 15 )
+  + PLACED ( 6480 2500 ) N ;
+- alu_out[3] + NET alu_out[3]
+  + LAYER metal3 ( -15 -15 ) ( 15 15 )
+  + PLACED ( 6480 3500 ) N ;
+END PINS
+
+NETS 112 ;
+- adder_inst.b_fmtd[3]
+  ( NAND2X1_22 A ) 
+  ( NOR2X1_11 A ) 
+  ( NAND2X1_12 Y ) 
+  ( NAND2X1_7 A ) 
+  ( NOR2X1_5 A ) 
+  ( AOI22X1_1 B ) 
+  ( NAND2X1_2 A ) 
+  ( OAI22X1_2 B ) 
+  ( INVX1_1 A ) ;
+- _16_
+  ( AOI22X1_2 A ) 
+  ( OAI22X1_1 A ) 
+  ( INVX1_1 Y ) ;
+- a_fmtd[2]
+  ( NAND2X1_23 B ) 
+  ( OR2X2_1 B ) 
+  ( AND2X2_4 B ) 
+  ( XNOR2X1_2 Y ) 
+  ( AOI22X1_1 C ) 
+  ( OAI22X1_2 C ) 
+  ( INVX2_1 A ) ;
+- _17_
+  ( NOR2X1_8 B ) 
+  ( AOI22X1_2 C ) 
+  ( OAI22X1_1 C ) 
+  ( INVX2_1 Y ) ;
+- a_fmtd[3]
+  ( NAND2X1_22 B ) 
+  ( NOR2X1_11 B ) 
+  ( NAND2X1_16 Y ) 
+  ( OAI21X1_2 A ) 
+  ( AOI22X1_2 B ) 
+  ( INVX2_2 A ) 
+  ( OAI22X1_1 B ) ;
+- adder_inst.b_fmtd[2]
+  ( NAND2X1_23 A ) 
+  ( OR2X2_1 A ) 
+  ( AND2X2_4 A ) 
+  ( XNOR2X1_1 Y ) 
+  ( NOR2X1_8 A ) 
+  ( AOI22X1_2 D ) 
+  ( INVX1_2 A ) 
+  ( OAI22X1_1 D ) ;
+- _18_
+  ( NOR2X1_1 A ) 
+  ( OAI22X1_1 Y ) ;
+- _19_
+  ( NAND2X1_7 B ) 
+  ( NOR2X1_5 B ) 
+  ( AOI22X1_1 A ) 
+  ( OAI22X1_2 A ) 
+  ( INVX2_2 Y ) ;
+- _20_
+  ( AOI22X1_1 D ) 
+  ( OAI22X1_2 D ) 
+  ( INVX1_2 Y ) ;
+- _21_
+  ( OAI21X1_1 B ) 
+  ( NOR2X1_1 B ) 
+  ( OAI22X1_2 Y ) ;
+- _22_
+  ( NAND2X1_1 A ) 
+  ( NOR2X1_1 Y ) ;
+- a_fmtd[1]
+  ( XOR2X1_3 B ) 
+  ( NOR2X1_10 B ) 
+  ( NAND2X1_20 B ) 
+  ( OAI22X1_4 Y ) 
+  ( INVX1_5 A ) 
+  ( XOR2X1_1 A ) ;
+- adder_inst.b_fmtd[1]
+  ( XOR2X1_3 A ) 
+  ( NOR2X1_10 A ) 
+  ( NAND2X1_20 A ) 
+  ( OAI22X1_3 Y ) 
+  ( NOR2X1_4 A ) 
+  ( NAND2X1_3 A ) 
+  ( XOR2X1_1 B ) ;
+- _23_
+  ( NOR2X1_2 A ) 
+  ( XOR2X1_1 Y ) ;
+- a_fmtd[0]
+  ( XOR2X1_4 B ) 
+  ( NAND2X1_21 B ) 
+  ( BUFX4_2 Y ) 
+  ( INVX1_6 A ) 
+  ( XOR2X1_2 A ) ;
+- adder_inst.b_fmtd[0]
+  ( XOR2X1_4 A ) 
+  ( NAND2X1_21 A ) 
+  ( BUFX4_1 Y ) 
+  ( NAND2X1_4 A ) 
+  ( XOR2X1_2 B ) ;
+- _24_
+  ( NOR2X1_2 B ) 
+  ( XOR2X1_2 Y ) ;
+- _25_
+  ( NAND2X1_1 B ) 
+  ( NOR2X1_2 Y ) ;
+- _26_
+  ( NAND3X1_1 C ) 
+  ( NOR2X1_3 B ) 
+  ( INVX1_3 A ) 
+  ( NAND2X1_1 Y ) ;
+- a_eq_b
+  ( NAND2X1_17 B ) 
+  ( INVX1_3 Y ) ;
+- b_signed
+  ( PIN b_signed ) 
+  ( NAND2X1_9 A ) 
+  ( OAI22X1_3 A ) 
+  ( OAI21X1_5 C ) 
+  ( OAI21X1_2 B ) 
+  ( NAND2X1_5 A ) 
+  ( NAND2X1_2 B ) ;
+- _27_
+  ( AND2X2_1 B ) 
+  ( NAND2X1_8 A ) 
+  ( INVX1_4 A ) 
+  ( NAND2X1_2 Y ) ;
+- _28_
+  ( NOR2X1_3 A ) 
+  ( INVX1_4 Y ) ;
+- _29_
+  ( AOI21X1_3 C ) 
+  ( NOR2X1_3 Y ) ;
+- _30_
+  ( NAND2X1_6 A ) 
+  ( OAI21X1_1 C ) 
+  ( AOI22X1_1 Y ) ;
+- _31_
+  ( NOR2X1_4 B ) 
+  ( NAND2X1_3 B ) 
+  ( INVX1_5 Y ) ;
+- _32_
+  ( AOI21X1_1 A ) 
+  ( NAND2X1_3 Y ) ;
+- _33_
+  ( NAND2X1_4 B ) 
+  ( INVX1_6 Y ) ;
+- _34_
+  ( AOI21X1_1 B ) 
+  ( NAND2X1_4 Y ) ;
+- _35_
+  ( AOI21X1_1 C ) 
+  ( NOR2X1_4 Y ) ;
+- _36_
+  ( OAI21X1_4 B ) 
+  ( NOR2X1_7 A ) 
+  ( OAI21X1_1 A ) 
+  ( AOI21X1_1 Y ) ;
+- _37_
+  ( AOI22X1_3 A ) 
+  ( NAND3X1_1 B ) 
+  ( OAI21X1_1 Y ) ;
+- _38_
+  ( AOI21X1_2 C ) 
+  ( NOR2X1_6 B ) 
+  ( NOR2X1_5 Y ) ;
+- a_signed
+  ( PIN a_signed ) 
+  ( NAND2X1_13 A ) 
+  ( OAI22X1_4 A ) 
+  ( OAI21X1_6 C ) 
+  ( OAI21X1_2 C ) 
+  ( NAND2X1_5 B ) ;
+- _39_
+  ( NOR2X1_6 A ) 
+  ( NAND2X1_5 Y ) ;
+- _40_
+  ( AOI22X1_3 B ) 
+  ( NAND3X1_1 A ) 
+  ( NOR2X1_6 Y ) ;
+- _41_
+  ( AOI21X1_3 B ) 
+  ( NAND3X1_1 Y ) ;
+- _42_
+  ( NAND2X1_6 B ) 
+  ( AOI22X1_2 Y ) ;
+- _43_
+  ( OAI21X1_4 A ) 
+  ( NOR2X1_7 B ) 
+  ( NAND2X1_6 Y ) ;
+- _44_
+  ( OAI21X1_3 A ) 
+  ( NOR2X1_7 Y ) ;
+- _45_
+  ( AOI21X1_2 A ) 
+  ( NAND2X1_7 Y ) ;
+- _46_
+  ( AOI21X1_2 B ) 
+  ( NOR2X1_8 Y ) ;
+- _47_
+  ( AND2X2_1 A ) 
+  ( NAND2X1_8 B ) 
+  ( AOI21X1_2 Y ) ;
+- _48_
+  ( OAI21X1_3 B ) 
+  ( NAND2X1_8 Y ) ;
+- _49_
+  ( AOI22X1_3 D ) 
+  ( OAI21X1_3 C ) 
+  ( OAI21X1_2 Y ) ;
+- _50_
+  ( AOI21X1_3 A ) 
+  ( OAI21X1_3 Y ) ;
+- a_gt_b
+  ( NAND2X1_19 B ) 
+  ( AOI21X1_3 Y ) ;
+- _51_
+  ( OAI21X1_4 C ) 
+  ( AND2X2_1 Y ) ;
+- _52_
+  ( AOI22X1_3 C ) 
+  ( OAI21X1_4 Y ) ;
+- a_lt_b
+  ( NAND2X1_18 B ) 
+  ( AOI22X1_3 Y ) ;
+- b[1]
+  ( PIN b[1] ) 
+  ( OAI21X1_5 B ) 
+  ( AND2X2_2 B ) 
+  ( INVX1_7 A ) ;
+- _53_
+  ( OAI22X1_3 B ) 
+  ( INVX1_7 Y ) ;
+- b[0]
+  ( PIN b[0] ) 
+  ( BUFX4_1 A ) 
+  ( OAI21X1_5 A ) 
+  ( AND2X2_2 A ) ;
+- _54_
+  ( OAI22X1_3 C ) 
+  ( AND2X2_2 Y ) ;
+- _55_
+  ( NAND2X1_10 B ) 
+  ( NAND3X1_2 C ) 
+  ( XNOR2X1_1 A ) 
+  ( OAI22X1_3 D ) 
+  ( OAI21X1_5 Y ) ;
+- b[2]
+  ( PIN b[2] ) 
+  ( NAND2X1_9 B ) 
+  ( XNOR2X1_1 B ) ;
+- _56_
+  ( NAND2X1_10 A ) 
+  ( NAND3X1_2 B ) 
+  ( NAND2X1_9 Y ) ;
+- b[3]
+  ( PIN b[3] ) 
+  ( INVX1_8 A ) 
+  ( NAND3X1_2 A ) ;
+- _57_
+  ( NAND2X1_12 A ) 
+  ( NAND3X1_2 Y ) ;
+- _58_
+  ( NAND2X1_11 A ) 
+  ( INVX1_8 Y ) ;
+- _59_
+  ( NAND2X1_11 B ) 
+  ( NAND2X1_10 Y ) ;
+- _60_
+  ( NAND2X1_12 B ) 
+  ( NAND2X1_11 Y ) ;
+- a[1]
+  ( PIN a[1] ) 
+  ( OAI21X1_6 B ) 
+  ( AND2X2_3 B ) 
+  ( INVX1_9 A ) ;
+- _61_
+  ( OAI22X1_4 B ) 
+  ( INVX1_9 Y ) ;
+- a[0]
+  ( PIN a[0] ) 
+  ( BUFX4_2 A ) 
+  ( OAI21X1_6 A ) 
+  ( AND2X2_3 A ) ;
+- _62_
+  ( OAI22X1_4 C ) 
+  ( AND2X2_3 Y ) ;
+- _63_
+  ( NAND2X1_14 B ) 
+  ( NAND3X1_3 C ) 
+  ( XNOR2X1_2 A ) 
+  ( OAI22X1_4 D ) 
+  ( OAI21X1_6 Y ) ;
+- a[2]
+  ( PIN a[2] ) 
+  ( NAND2X1_13 B ) 
+  ( XNOR2X1_2 B ) ;
+- _64_
+  ( NAND2X1_14 A ) 
+  ( NAND3X1_3 B ) 
+  ( NAND2X1_13 Y ) ;
+- a[3]
+  ( PIN a[3] ) 
+  ( INVX1_10 A ) 
+  ( NAND3X1_3 A ) ;
+- _65_
+  ( NAND2X1_16 A ) 
+  ( NAND3X1_3 Y ) ;
+- _66_
+  ( NAND2X1_15 A ) 
+  ( INVX1_10 Y ) ;
+- _67_
+  ( NAND2X1_15 B ) 
+  ( NAND2X1_14 Y ) ;
+- _68_
+  ( NAND2X1_16 B ) 
+  ( NAND2X1_15 Y ) ;
+- adder_inst.full_sum[0]
+  ( XOR2X1_4 Y ) 
+  ( INVX1_11 A ) ;
+- _69_
+  ( NOR2X1_9 B ) 
+  ( INVX1_11 Y ) ;
+- op_code
+  ( PIN op_code ) 
+  ( OAI21X1_9 B ) 
+  ( NAND2X1_19 A ) 
+  ( OAI21X1_8 B ) 
+  ( NAND2X1_18 A ) 
+  ( OAI21X1_7 B ) 
+  ( NAND2X1_17 A ) 
+  ( NOR2X1_9 A ) ;
+- _0_[0]
+  ( BUFX2_1 A ) 
+  ( NOR2X1_9 Y ) ;
+- adder_inst.full_sum[1]
+  ( XNOR2X1_4 Y ) 
+  ( INVX1_12 A ) ;
+- _70_
+  ( OAI21X1_7 A ) 
+  ( INVX1_12 Y ) ;
+- _71_
+  ( OAI21X1_7 C ) 
+  ( NAND2X1_17 Y ) ;
+- _0_[1]
+  ( BUFX2_2 A ) 
+  ( OAI21X1_7 Y ) ;
+- adder_inst.full_sum[2]
+  ( XNOR2X1_5 Y ) 
+  ( INVX1_13 A ) ;
+- _72_
+  ( OAI21X1_8 A ) 
+  ( INVX1_13 Y ) ;
+- _73_
+  ( OAI21X1_8 C ) 
+  ( NAND2X1_18 Y ) ;
+- _0_[2]
+  ( BUFX2_3 A ) 
+  ( OAI21X1_8 Y ) ;
+- adder_inst.full_sum[3]
+  ( XNOR2X1_3 Y ) 
+  ( INVX1_14 A ) ;
+- _74_
+  ( OAI21X1_9 A ) 
+  ( INVX1_14 Y ) ;
+- _75_
+  ( OAI21X1_9 C ) 
+  ( NAND2X1_19 Y ) ;
+- _0_[3]
+  ( BUFX2_4 A ) 
+  ( OAI21X1_9 Y ) ;
+- alu_out[0]
+  ( PIN alu_out[0] ) 
+  ( BUFX2_1 Y ) ;
+- alu_out[1]
+  ( PIN alu_out[1] ) 
+  ( BUFX2_2 Y ) ;
+- alu_out[2]
+  ( PIN alu_out[2] ) 
+  ( BUFX2_3 Y ) ;
+- alu_out[3]
+  ( PIN alu_out[3] ) 
+  ( BUFX2_4 Y ) ;
+- _1_
+  ( MUX2X1_1 Y ) 
+  ( BUFX2_5 A ) ;
+- overflow
+  ( PIN overflow ) 
+  ( BUFX2_5 Y ) ;
+- _2_
+  ( AOI21X1_4 C ) 
+  ( AND2X2_4 Y ) ;
+- _3_
+  ( OAI21X1_10 C ) 
+  ( NAND2X1_20 Y ) ;
+- _4_
+  ( XNOR2X1_4 B ) 
+  ( OAI21X1_10 B ) 
+  ( NAND2X1_21 Y ) ;
+- _5_
+  ( OAI21X1_10 A ) 
+  ( NOR2X1_10 Y ) ;
+- _6_
+  ( XNOR2X1_5 A ) 
+  ( AOI21X1_4 B ) 
+  ( OAI21X1_10 Y ) ;
+- _7_
+  ( NAND2X1_24 B ) 
+  ( AOI21X1_4 A ) 
+  ( OR2X2_1 Y ) ;
+- _8_
+  ( MUX2X1_1 S ) 
+  ( XNOR2X1_3 A ) 
+  ( AOI21X1_4 Y ) ;
+- _9_
+  ( INVX1_15 A ) 
+  ( NOR2X1_11 Y ) ;
+- _10_
+  ( MUX2X1_1 B ) 
+  ( AND2X2_5 A ) 
+  ( INVX1_15 Y ) ;
+- _11_
+  ( MUX2X1_1 A ) 
+  ( AND2X2_5 B ) 
+  ( NAND2X1_22 Y ) ;
+- _12_
+  ( XNOR2X1_3 B ) 
+  ( AND2X2_5 Y ) ;
+- _13_
+  ( XNOR2X1_4 A ) 
+  ( XOR2X1_3 Y ) ;
+- _14_
+  ( NAND2X1_24 A ) 
+  ( NAND2X1_23 Y ) ;
+- _15_
+  ( XNOR2X1_5 B ) 
+  ( NAND2X1_24 Y ) ;
+- gnd
+  ( BUFX2_6 A ) ;
+- adder_inst.full_sum[4]
+  ( BUFX2_6 Y ) ;
+END NETS
+
+SPECIALNETS 2 ;
+- vdd
++ FIXED metal1 40 ( 1760 50 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 1760 50 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 1760 50 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 1760 50 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 1760 50 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 1760 2050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 1760 2050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 1760 2050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 1760 2050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 1760 2050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 1760 2050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 1760 2050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 1760 2050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 1760 2050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 1760 2050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 1760 4050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 1760 4050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 1760 4050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 1760 4050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 1760 4050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 1760 4050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 1760 4050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 1760 4050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 1760 4050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 1760 4050 ) ( * * ) viagen65_post
+  NEW metal6 160 ( 1760 -300 ) ( * 5300 )
+ ;
+- gnd
++ FIXED metal1 40 ( 4320 1050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 4320 1050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 4320 1050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 4320 1050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 4320 1050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 4320 1050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 4320 1050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 4320 1050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 4320 1050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 4320 1050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 4320 3050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 4320 3050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 4320 3050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 4320 3050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 4320 3050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 4320 3050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 4320 3050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 4320 3050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 4320 3050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 4320 3050 ) ( * * ) viagen65_post
+  NEW metal1 40 ( 4320 5050 ) ( * * ) viagen21_post
+  NEW metal2 40 ( 4320 5050 ) ( * * ) viagen32_post
+  NEW metal3 40 ( 4320 5050 ) ( * * ) viagen43_post
+  NEW metal4 40 ( 4320 5050 ) ( * * ) viagen54_post
+  NEW metal5 50 ( 4320 5050 ) ( * * ) viagen65_post
+  NEW metal6 160 ( 4320 -300 ) ( * 5300 )
+ ;
+END SPECIALNETS
+END DESIGN

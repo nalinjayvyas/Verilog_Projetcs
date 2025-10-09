@@ -1,0 +1,246 @@
+$date
+	Thu Oct  9 17:47:24 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_alu $end
+$var wire 1 ! overflow $end
+$var wire 3 " cmp_flag [2:0] $end
+$var wire 4 # alu_out [3:0] $end
+$var reg 4 $ a [3:0] $end
+$var reg 1 % a_signed $end
+$var reg 4 & b [3:0] $end
+$var reg 1 ' b_signed $end
+$var reg 1 ( op_code $end
+$scope module uut $end
+$var wire 4 ) a [3:0] $end
+$var wire 1 % a_signed $end
+$var wire 4 * b [3:0] $end
+$var wire 1 ' b_signed $end
+$var wire 1 ( op_code $end
+$var wire 4 + sum [3:0] $end
+$var wire 1 ! overflow $end
+$var wire 4 , b_fmtd [3:0] $end
+$var wire 4 - alu_out [3:0] $end
+$var wire 1 . a_lt_b $end
+$var wire 1 / a_gt_b $end
+$var wire 4 0 a_fmtd [3:0] $end
+$var wire 1 1 a_eq_b $end
+$scope module adder_inst $end
+$var wire 1 ! overflow $end
+$var wire 4 2 sum [3:0] $end
+$var wire 5 3 full_sum [4:0] $end
+$var wire 4 4 b_fmtd [3:0] $end
+$var wire 4 5 a_fmtd [3:0] $end
+$upscope $end
+$scope module cmp_inst $end
+$var wire 1 % a_signed $end
+$var wire 1 ' b_signed $end
+$var wire 4 6 b_fmtd [3:0] $end
+$var wire 4 7 a_fmtd [3:0] $end
+$var reg 1 1 a_eq_b $end
+$var reg 1 / a_gt_b $end
+$var reg 1 . a_lt_b $end
+$upscope $end
+$scope module formatter_inst $end
+$var wire 4 8 a [3:0] $end
+$var wire 1 % a_signed $end
+$var wire 4 9 b [3:0] $end
+$var wire 1 ' b_signed $end
+$var reg 4 : a_fmtd [3:0] $end
+$var reg 4 ; b_fmtd [3:0] $end
+$upscope $end
+$scope module mux_inst $end
+$var wire 1 1 a_eq_b $end
+$var wire 1 / a_gt_b $end
+$var wire 1 . a_lt_b $end
+$var wire 1 ( op_code $end
+$var wire 4 < sum [3:0] $end
+$var wire 4 = alu_out [3:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b101 =
+b101 <
+b10 ;
+b11 :
+b10 9
+b11 8
+b11 7
+b10 6
+b11 5
+b10 4
+b101 3
+b101 2
+01
+b11 0
+1/
+0.
+b101 -
+b10 ,
+b101 +
+b10 *
+b11 )
+0(
+0'
+b10 &
+0%
+b11 $
+b101 #
+b10 "
+0!
+$end
+#10000
+1!
+b100 "
+b1001 #
+b1001 -
+b1001 =
+b1001 +
+b1001 2
+b1001 <
+b1001 3
+b111 0
+b111 5
+b111 7
+b111 :
+b111 $
+b111 )
+b111 8
+#20000
+0!
+b111 "
+b1111 #
+b1111 -
+b1111 =
+b1111 +
+b1111 2
+b1111 <
+1.
+0/
+b1111 3
+b1101 0
+b1101 5
+b1101 7
+b1101 :
+1%
+b11 $
+b11 )
+b11 8
+#30000
+1!
+b11 "
+b111 #
+b111 -
+b111 =
+b111 +
+b111 2
+b111 <
+b1110 ,
+b1110 4
+b1110 6
+b1110 ;
+b10111 3
+b1001 0
+b1001 5
+b1001 7
+b1001 :
+1'
+b111 $
+b111 )
+b111 8
+#40000
+0!
+b10 "
+b101 +
+b101 2
+b101 <
+b100 #
+b100 -
+b100 =
+b11 ,
+b11 4
+b11 6
+b11 ;
+b101 3
+b10 0
+b10 5
+b10 7
+b10 :
+1(
+0'
+0%
+b11 &
+b11 *
+b11 9
+b10 $
+b10 )
+b10 8
+#50000
+b100 "
+b1000 #
+b1000 -
+b1000 =
+b111 +
+b111 2
+b111 <
+0.
+1/
+b111 3
+b100 0
+b100 5
+b100 7
+b100 :
+b100 $
+b100 )
+b100 8
+#60000
+b1 "
+b10 #
+b10 -
+b10 =
+b1010 +
+b1010 2
+b1010 <
+11
+0/
+b1101 ,
+b1101 4
+b1101 6
+b1101 ;
+b11010 3
+b1101 0
+b1101 5
+b1101 7
+b1101 :
+1'
+1%
+b11 $
+b11 )
+b11 8
+#70000
+b100 "
+b1000 #
+b1000 -
+b1000 =
+b1011 +
+b1011 2
+b1011 <
+01
+1/
+b11011 3
+b1110 0
+b1110 5
+b1110 7
+b1110 :
+b10 $
+b10 )
+b10 8
+#80000

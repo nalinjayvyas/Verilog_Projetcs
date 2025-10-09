@@ -1,0 +1,1293 @@
+cell 0 INVX1_1
+left -80 right 80 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed1 layer 1 -40 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed2 layer 1 40 500
+pin name A signal adder_inst.b_fmtd[3] layer 1 -40 -270
+pin name Y signal _16_ layer 1 40 0
+cell 1 INVX2_1
+left -80 right 80 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed1 layer 1 -40 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed2 layer 1 40 500
+pin name A signal a_fmtd[2] layer 1 -40 -170
+pin name Y signal _17_ layer 1 40 0
+cell 2 OAI22X1_1
+left -200 right 200 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -160 -500
+   equiv name twfeed1 layer 1 -160 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed2 layer 1 -80 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed3 layer 1 0 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed4 layer 1 80 500
+pin name twfeed5 signal TW_PASS_THRU layer 1 160 -500
+   equiv name twfeed5 layer 1 160 500
+pin name A signal _16_ layer 1 -120 -165
+pin name B signal a_fmtd[3] layer 1 -80 -70
+pin name C signal _17_ layer 1 160 -131
+pin name D signal adder_inst.b_fmtd[2] layer 1 80 -70
+pin name Y signal _18_ layer 1 0 -150
+cell 3 INVX2_2
+left -80 right 80 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed1 layer 1 -40 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed2 layer 1 40 500
+pin name A signal a_fmtd[3] layer 1 -40 -170
+pin name Y signal _19_ layer 1 40 0
+cell 4 INVX1_2
+left -80 right 80 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed1 layer 1 -40 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed2 layer 1 40 500
+pin name A signal adder_inst.b_fmtd[2] layer 1 -40 -270
+pin name Y signal _20_ layer 1 40 0
+cell 5 OAI22X1_2
+left -200 right 200 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -160 -500
+   equiv name twfeed1 layer 1 -160 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed2 layer 1 -80 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed3 layer 1 0 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed4 layer 1 80 500
+pin name twfeed5 signal TW_PASS_THRU layer 1 160 -500
+   equiv name twfeed5 layer 1 160 500
+pin name A signal _19_ layer 1 -120 -165
+pin name B signal adder_inst.b_fmtd[3] layer 1 -80 -70
+pin name C signal a_fmtd[2] layer 1 160 -131
+pin name D signal _20_ layer 1 80 -70
+pin name Y signal _21_ layer 1 0 -150
+cell 6 NOR2X1_1
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal _18_ layer 1 -80 -270
+pin name B signal _21_ layer 1 80 -31
+pin name Y signal _22_ layer 1 0 -150
+cell 7 XOR2X1_1
+left -280 right 280 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -240 -500
+   equiv name twfeed1 layer 1 -240 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -160 -500
+   equiv name twfeed2 layer 1 -160 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed3 layer 1 -80 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed4 layer 1 0 500
+pin name twfeed5 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed5 layer 1 80 500
+pin name twfeed6 signal TW_PASS_THRU layer 1 160 -500
+   equiv name twfeed6 layer 1 160 500
+pin name twfeed7 signal TW_PASS_THRU layer 1 240 -500
+   equiv name twfeed7 layer 1 240 500
+pin name A signal a_fmtd[1] layer 1 -205 -145
+pin name B signal adder_inst.b_fmtd[1] layer 1 219 -150
+pin name Y signal _23_ layer 1 0 -350
+cell 8 XOR2X1_2
+left -280 right 280 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -240 -500
+   equiv name twfeed1 layer 1 -240 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -160 -500
+   equiv name twfeed2 layer 1 -160 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed3 layer 1 -80 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed4 layer 1 0 500
+pin name twfeed5 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed5 layer 1 80 500
+pin name twfeed6 signal TW_PASS_THRU layer 1 160 -500
+   equiv name twfeed6 layer 1 160 500
+pin name twfeed7 signal TW_PASS_THRU layer 1 240 -500
+   equiv name twfeed7 layer 1 240 500
+pin name A signal a_fmtd[0] layer 1 -205 -145
+pin name B signal adder_inst.b_fmtd[0] layer 1 219 -150
+pin name Y signal _24_ layer 1 0 -350
+cell 9 NOR2X1_2
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal _23_ layer 1 -80 -270
+pin name B signal _24_ layer 1 80 -31
+pin name Y signal _25_ layer 1 0 -150
+cell 10 NAND2X1_1
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal _22_ layer 1 -80 -170
+pin name B signal _25_ layer 1 80 70
+pin name Y signal _26_ layer 1 50 -340
+cell 11 INVX1_3
+left -80 right 80 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed1 layer 1 -40 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed2 layer 1 40 500
+pin name A signal _26_ layer 1 -40 -270
+pin name Y signal a_eq_b layer 1 40 0
+cell 12 NAND2X1_2
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal adder_inst.b_fmtd[3] layer 1 -80 -170
+pin name B signal b_signed layer 1 80 70
+pin name Y signal _27_ layer 1 50 -340
+cell 13 INVX1_4
+left -80 right 80 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed1 layer 1 -40 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed2 layer 1 40 500
+pin name A signal _27_ layer 1 -40 -270
+pin name Y signal _28_ layer 1 40 0
+cell 14 NOR2X1_3
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal _28_ layer 1 -80 -270
+pin name B signal _26_ layer 1 80 -31
+pin name Y signal _29_ layer 1 0 -150
+cell 15 AOI22X1_1
+left -200 right 200 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -160 -500
+   equiv name twfeed1 layer 1 -160 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed2 layer 1 -80 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed3 layer 1 0 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed4 layer 1 80 500
+pin name twfeed5 signal TW_PASS_THRU layer 1 160 -500
+   equiv name twfeed5 layer 1 160 500
+pin name A signal _19_ layer 1 -120 -35
+pin name B signal adder_inst.b_fmtd[3] layer 1 -80 -131
+pin name C signal a_fmtd[2] layer 1 160 -31
+pin name D signal _20_ layer 1 70 -90
+pin name Y signal _30_ layer 1 5 -216
+cell 16 INVX1_5
+left -80 right 80 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed1 layer 1 -40 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed2 layer 1 40 500
+pin name A signal a_fmtd[1] layer 1 -40 -270
+pin name Y signal _31_ layer 1 40 0
+cell 17 NAND2X1_3
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal adder_inst.b_fmtd[1] layer 1 -80 -170
+pin name B signal _31_ layer 1 80 70
+pin name Y signal _32_ layer 1 50 -340
+cell 18 INVX1_6
+left -80 right 80 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed1 layer 1 -40 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed2 layer 1 40 500
+pin name A signal a_fmtd[0] layer 1 -40 -270
+pin name Y signal _33_ layer 1 40 0
+cell 19 NAND2X1_4
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal adder_inst.b_fmtd[0] layer 1 -80 -170
+pin name B signal _33_ layer 1 80 70
+pin name Y signal _34_ layer 1 50 -340
+cell 20 NOR2X1_4
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal adder_inst.b_fmtd[1] layer 1 -80 -270
+pin name B signal _31_ layer 1 80 -31
+pin name Y signal _35_ layer 1 0 -150
+cell 21 AOI21X1_1
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal _32_ layer 1 -80 -35
+pin name B signal _34_ layer 1 -40 -131
+pin name C signal _35_ layer 1 120 -251
+pin name Y signal _36_ layer 1 40 -340
+cell 22 OAI21X1_1
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal _36_ layer 1 -80 -165
+pin name B signal _21_ layer 1 -40 -70
+pin name C signal _30_ layer 1 80 150
+pin name Y signal _37_ layer 1 25 -50
+cell 23 NOR2X1_5
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal adder_inst.b_fmtd[3] layer 1 -80 -270
+pin name B signal _19_ layer 1 80 -31
+pin name Y signal _38_ layer 1 0 -150
+cell 24 NAND2X1_5
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal b_signed layer 1 -80 -170
+pin name B signal a_signed layer 1 80 70
+pin name Y signal _39_ layer 1 50 -340
+cell 25 NOR2X1_6
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal _39_ layer 1 -80 -270
+pin name B signal _38_ layer 1 80 -31
+pin name Y signal _40_ layer 1 0 -150
+cell 26 NAND3X1_1
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal _40_ layer 1 -120 30
+pin name B signal _37_ layer 1 -20 -50
+pin name C signal _26_ layer 1 40 130
+pin name Y signal _41_ layer 1 -40 340
+cell 27 AOI22X1_2
+left -200 right 200 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -160 -500
+   equiv name twfeed1 layer 1 -160 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed2 layer 1 -80 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed3 layer 1 0 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed4 layer 1 80 500
+pin name twfeed5 signal TW_PASS_THRU layer 1 160 -500
+   equiv name twfeed5 layer 1 160 500
+pin name A signal _16_ layer 1 -120 -35
+pin name B signal a_fmtd[3] layer 1 -80 -131
+pin name C signal _17_ layer 1 160 -31
+pin name D signal adder_inst.b_fmtd[2] layer 1 70 -90
+pin name Y signal _42_ layer 1 5 -216
+cell 28 NAND2X1_6
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal _30_ layer 1 -80 -170
+pin name B signal _42_ layer 1 80 70
+pin name Y signal _43_ layer 1 50 -340
+cell 29 NOR2X1_7
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal _36_ layer 1 -80 -270
+pin name B signal _43_ layer 1 80 -31
+pin name Y signal _44_ layer 1 0 -150
+cell 30 NAND2X1_7
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal adder_inst.b_fmtd[3] layer 1 -80 -170
+pin name B signal _19_ layer 1 80 70
+pin name Y signal _45_ layer 1 50 -340
+cell 31 NOR2X1_8
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal adder_inst.b_fmtd[2] layer 1 -80 -270
+pin name B signal _17_ layer 1 80 -31
+pin name Y signal _46_ layer 1 0 -150
+cell 32 AOI21X1_2
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal _45_ layer 1 -80 -35
+pin name B signal _46_ layer 1 -40 -131
+pin name C signal _38_ layer 1 120 -251
+pin name Y signal _47_ layer 1 40 -340
+cell 33 NAND2X1_8
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal _27_ layer 1 -80 -170
+pin name B signal _47_ layer 1 80 70
+pin name Y signal _48_ layer 1 50 -340
+cell 34 OAI21X1_2
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal a_fmtd[3] layer 1 -80 -165
+pin name B signal b_signed layer 1 -40 -70
+pin name C signal a_signed layer 1 80 150
+pin name Y signal _49_ layer 1 25 -50
+cell 35 OAI21X1_3
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal _44_ layer 1 -80 -165
+pin name B signal _48_ layer 1 -40 -70
+pin name C signal _49_ layer 1 80 150
+pin name Y signal _50_ layer 1 25 -50
+cell 36 AOI21X1_3
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal _50_ layer 1 -80 -35
+pin name B signal _41_ layer 1 -40 -131
+pin name C signal _29_ layer 1 120 -251
+pin name Y signal a_gt_b layer 1 40 -340
+cell 37 AND2X2_1
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal _47_ layer 1 -120 -131
+pin name B signal _27_ layer 1 -40 -50
+pin name Y signal _51_ layer 1 89 -340
+cell 38 OAI21X1_4
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal _43_ layer 1 -80 -165
+pin name B signal _36_ layer 1 -40 -70
+pin name C signal _51_ layer 1 80 150
+pin name Y signal _52_ layer 1 25 -50
+cell 39 AOI22X1_3
+left -200 right 200 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -160 -500
+   equiv name twfeed1 layer 1 -160 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed2 layer 1 -80 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed3 layer 1 0 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed4 layer 1 80 500
+pin name twfeed5 signal TW_PASS_THRU layer 1 160 -500
+   equiv name twfeed5 layer 1 160 500
+pin name A signal _37_ layer 1 -120 -35
+pin name B signal _40_ layer 1 -80 -131
+pin name C signal _52_ layer 1 160 -31
+pin name D signal _49_ layer 1 70 -90
+pin name Y signal a_lt_b layer 1 5 -216
+cell 40 INVX1_7
+left -80 right 80 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed1 layer 1 -40 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed2 layer 1 40 500
+pin name A signal b[1] layer 1 -40 -270
+pin name Y signal _53_ layer 1 40 0
+cell 41 AND2X2_2
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal b[0] layer 1 -120 -131
+pin name B signal b[1] layer 1 -40 -50
+pin name Y signal _54_ layer 1 89 -340
+cell 42 OAI21X1_5
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal b[0] layer 1 -80 -165
+pin name B signal b[1] layer 1 -40 -70
+pin name C signal b_signed layer 1 80 150
+pin name Y signal _55_ layer 1 25 -50
+cell 43 OAI22X1_3
+left -200 right 200 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -160 -500
+   equiv name twfeed1 layer 1 -160 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed2 layer 1 -80 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed3 layer 1 0 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed4 layer 1 80 500
+pin name twfeed5 signal TW_PASS_THRU layer 1 160 -500
+   equiv name twfeed5 layer 1 160 500
+pin name A signal b_signed layer 1 -120 -165
+pin name B signal _53_ layer 1 -80 -70
+pin name C signal _54_ layer 1 160 -131
+pin name D signal _55_ layer 1 80 -70
+pin name Y signal adder_inst.b_fmtd[1] layer 1 0 -150
+cell 44 XNOR2X1_1
+left -280 right 280 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -240 -500
+   equiv name twfeed1 layer 1 -240 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -160 -500
+   equiv name twfeed2 layer 1 -160 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed3 layer 1 -80 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed4 layer 1 0 500
+pin name twfeed5 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed5 layer 1 80 500
+pin name twfeed6 signal TW_PASS_THRU layer 1 160 -500
+   equiv name twfeed6 layer 1 160 500
+pin name twfeed7 signal TW_PASS_THRU layer 1 240 -500
+   equiv name twfeed7 layer 1 240 500
+pin name A signal _55_ layer 1 -105 -180
+pin name B signal b[2] layer 1 219 -150
+pin name Y signal adder_inst.b_fmtd[2] layer 1 25 -250
+cell 45 NAND2X1_9
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal b_signed layer 1 -80 -170
+pin name B signal b[2] layer 1 80 70
+pin name Y signal _56_ layer 1 50 -340
+cell 46 NAND3X1_2
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal b[3] layer 1 -120 30
+pin name B signal _56_ layer 1 -20 -50
+pin name C signal _55_ layer 1 40 130
+pin name Y signal _57_ layer 1 -40 340
+cell 47 INVX1_8
+left -80 right 80 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed1 layer 1 -40 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed2 layer 1 40 500
+pin name A signal b[3] layer 1 -40 -270
+pin name Y signal _58_ layer 1 40 0
+cell 48 NAND2X1_10
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal _56_ layer 1 -80 -170
+pin name B signal _55_ layer 1 80 70
+pin name Y signal _59_ layer 1 50 -340
+cell 49 NAND2X1_11
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal _58_ layer 1 -80 -170
+pin name B signal _59_ layer 1 80 70
+pin name Y signal _60_ layer 1 50 -340
+cell 50 NAND2X1_12
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal _57_ layer 1 -80 -170
+pin name B signal _60_ layer 1 80 70
+pin name Y signal adder_inst.b_fmtd[3] layer 1 50 -340
+cell 51 INVX1_9
+left -80 right 80 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed1 layer 1 -40 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed2 layer 1 40 500
+pin name A signal a[1] layer 1 -40 -270
+pin name Y signal _61_ layer 1 40 0
+cell 52 AND2X2_3
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal a[0] layer 1 -120 -131
+pin name B signal a[1] layer 1 -40 -50
+pin name Y signal _62_ layer 1 89 -340
+cell 53 OAI21X1_6
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal a[0] layer 1 -80 -165
+pin name B signal a[1] layer 1 -40 -70
+pin name C signal a_signed layer 1 80 150
+pin name Y signal _63_ layer 1 25 -50
+cell 54 OAI22X1_4
+left -200 right 200 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -160 -500
+   equiv name twfeed1 layer 1 -160 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed2 layer 1 -80 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed3 layer 1 0 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed4 layer 1 80 500
+pin name twfeed5 signal TW_PASS_THRU layer 1 160 -500
+   equiv name twfeed5 layer 1 160 500
+pin name A signal a_signed layer 1 -120 -165
+pin name B signal _61_ layer 1 -80 -70
+pin name C signal _62_ layer 1 160 -131
+pin name D signal _63_ layer 1 80 -70
+pin name Y signal a_fmtd[1] layer 1 0 -150
+cell 55 XNOR2X1_2
+left -280 right 280 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -240 -500
+   equiv name twfeed1 layer 1 -240 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -160 -500
+   equiv name twfeed2 layer 1 -160 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed3 layer 1 -80 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed4 layer 1 0 500
+pin name twfeed5 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed5 layer 1 80 500
+pin name twfeed6 signal TW_PASS_THRU layer 1 160 -500
+   equiv name twfeed6 layer 1 160 500
+pin name twfeed7 signal TW_PASS_THRU layer 1 240 -500
+   equiv name twfeed7 layer 1 240 500
+pin name A signal _63_ layer 1 -105 -180
+pin name B signal a[2] layer 1 219 -150
+pin name Y signal a_fmtd[2] layer 1 25 -250
+cell 56 NAND2X1_13
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal a_signed layer 1 -80 -170
+pin name B signal a[2] layer 1 80 70
+pin name Y signal _64_ layer 1 50 -340
+cell 57 NAND3X1_3
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal a[3] layer 1 -120 30
+pin name B signal _64_ layer 1 -20 -50
+pin name C signal _63_ layer 1 40 130
+pin name Y signal _65_ layer 1 -40 340
+cell 58 INVX1_10
+left -80 right 80 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed1 layer 1 -40 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed2 layer 1 40 500
+pin name A signal a[3] layer 1 -40 -270
+pin name Y signal _66_ layer 1 40 0
+cell 59 NAND2X1_14
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal _64_ layer 1 -80 -170
+pin name B signal _63_ layer 1 80 70
+pin name Y signal _67_ layer 1 50 -340
+cell 60 NAND2X1_15
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal _66_ layer 1 -80 -170
+pin name B signal _67_ layer 1 80 70
+pin name Y signal _68_ layer 1 50 -340
+cell 61 NAND2X1_16
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal _65_ layer 1 -80 -170
+pin name B signal _68_ layer 1 80 70
+pin name Y signal a_fmtd[3] layer 1 50 -340
+cell 62 BUFX4_1
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal b[0] layer 1 -115 -50
+pin name Y signal adder_inst.b_fmtd[0] layer 1 44 -150
+cell 63 BUFX4_2
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal a[0] layer 1 -115 -50
+pin name Y signal a_fmtd[0] layer 1 44 -150
+cell 64 INVX1_11
+left -80 right 80 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed1 layer 1 -40 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed2 layer 1 40 500
+pin name A signal adder_inst.full_sum[0] layer 1 -40 -270
+pin name Y signal _69_ layer 1 40 0
+cell 65 NOR2X1_9
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal op_code layer 1 -80 -270
+pin name B signal _69_ layer 1 80 -31
+pin name Y signal _0_[0] layer 1 0 -150
+cell 66 INVX1_12
+left -80 right 80 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed1 layer 1 -40 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed2 layer 1 40 500
+pin name A signal adder_inst.full_sum[1] layer 1 -40 -270
+pin name Y signal _70_ layer 1 40 0
+cell 67 NAND2X1_17
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal op_code layer 1 -80 -170
+pin name B signal a_eq_b layer 1 80 70
+pin name Y signal _71_ layer 1 50 -340
+cell 68 OAI21X1_7
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal _70_ layer 1 -80 -165
+pin name B signal op_code layer 1 -40 -70
+pin name C signal _71_ layer 1 80 150
+pin name Y signal _0_[1] layer 1 25 -50
+cell 69 INVX1_13
+left -80 right 80 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed1 layer 1 -40 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed2 layer 1 40 500
+pin name A signal adder_inst.full_sum[2] layer 1 -40 -270
+pin name Y signal _72_ layer 1 40 0
+cell 70 NAND2X1_18
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal op_code layer 1 -80 -170
+pin name B signal a_lt_b layer 1 80 70
+pin name Y signal _73_ layer 1 50 -340
+cell 71 OAI21X1_8
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal _72_ layer 1 -80 -165
+pin name B signal op_code layer 1 -40 -70
+pin name C signal _73_ layer 1 80 150
+pin name Y signal _0_[2] layer 1 25 -50
+cell 72 INVX1_14
+left -80 right 80 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed1 layer 1 -40 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed2 layer 1 40 500
+pin name A signal adder_inst.full_sum[3] layer 1 -40 -270
+pin name Y signal _74_ layer 1 40 0
+cell 73 NAND2X1_19
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal op_code layer 1 -80 -170
+pin name B signal a_gt_b layer 1 80 70
+pin name Y signal _75_ layer 1 50 -340
+cell 74 OAI21X1_9
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal _74_ layer 1 -80 -165
+pin name B signal op_code layer 1 -40 -70
+pin name C signal _75_ layer 1 80 150
+pin name Y signal _0_[3] layer 1 25 -50
+cell 75 BUFX2_1
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal _0_[0] layer 1 -80 -70
+pin name Y signal alu_out[0] layer 1 85 0
+cell 76 BUFX2_2
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal _0_[1] layer 1 -80 -70
+pin name Y signal alu_out[1] layer 1 85 0
+cell 77 BUFX2_3
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal _0_[2] layer 1 -80 -70
+pin name Y signal alu_out[2] layer 1 85 0
+cell 78 BUFX2_4
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal _0_[3] layer 1 -80 -70
+pin name Y signal alu_out[3] layer 1 85 0
+cell 79 BUFX2_5
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal _1_ layer 1 -80 -70
+pin name Y signal overflow layer 1 85 0
+cell 80 AND2X2_4
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal adder_inst.b_fmtd[2] layer 1 -120 -131
+pin name B signal a_fmtd[2] layer 1 -40 -50
+pin name Y signal _2_ layer 1 89 -340
+cell 81 NAND2X1_20
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal adder_inst.b_fmtd[1] layer 1 -80 -170
+pin name B signal a_fmtd[1] layer 1 80 70
+pin name Y signal _3_ layer 1 50 -340
+cell 82 NAND2X1_21
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal adder_inst.b_fmtd[0] layer 1 -80 -170
+pin name B signal a_fmtd[0] layer 1 80 70
+pin name Y signal _4_ layer 1 50 -340
+cell 83 NOR2X1_10
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal adder_inst.b_fmtd[1] layer 1 -80 -270
+pin name B signal a_fmtd[1] layer 1 80 -31
+pin name Y signal _5_ layer 1 0 -150
+cell 84 OAI21X1_10
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal _5_ layer 1 -80 -165
+pin name B signal _4_ layer 1 -40 -70
+pin name C signal _3_ layer 1 80 150
+pin name Y signal _6_ layer 1 25 -50
+cell 85 OR2X2_1
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal adder_inst.b_fmtd[2] layer 1 -120 -270
+pin name B signal a_fmtd[2] layer 1 -20 -111
+pin name Y signal _7_ layer 1 120 -50
+cell 86 AOI21X1_4
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal _7_ layer 1 -80 -35
+pin name B signal _6_ layer 1 -40 -131
+pin name C signal _2_ layer 1 120 -251
+pin name Y signal _8_ layer 1 40 -340
+cell 87 NOR2X1_11
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal adder_inst.b_fmtd[3] layer 1 -80 -270
+pin name B signal a_fmtd[3] layer 1 80 -31
+pin name Y signal _9_ layer 1 0 -150
+cell 88 INVX1_15
+left -80 right 80 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed1 layer 1 -40 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed2 layer 1 40 500
+pin name A signal _9_ layer 1 -40 -270
+pin name Y signal _10_ layer 1 40 0
+cell 89 NAND2X1_22
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal adder_inst.b_fmtd[3] layer 1 -80 -170
+pin name B signal a_fmtd[3] layer 1 80 70
+pin name Y signal _11_ layer 1 50 -340
+cell 90 AND2X2_5
+left -160 right 160 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed1 layer 1 -120 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed2 layer 1 -40 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed3 layer 1 40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed4 layer 1 120 500
+pin name A signal _10_ layer 1 -120 -131
+pin name B signal _11_ layer 1 -40 -50
+pin name Y signal _12_ layer 1 89 -340
+cell 91 XNOR2X1_3
+left -280 right 280 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -240 -500
+   equiv name twfeed1 layer 1 -240 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -160 -500
+   equiv name twfeed2 layer 1 -160 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed3 layer 1 -80 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed4 layer 1 0 500
+pin name twfeed5 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed5 layer 1 80 500
+pin name twfeed6 signal TW_PASS_THRU layer 1 160 -500
+   equiv name twfeed6 layer 1 160 500
+pin name twfeed7 signal TW_PASS_THRU layer 1 240 -500
+   equiv name twfeed7 layer 1 240 500
+pin name A signal _8_ layer 1 -105 -180
+pin name B signal _12_ layer 1 219 -150
+pin name Y signal adder_inst.full_sum[3] layer 1 25 -250
+cell 92 MUX2X1_1
+left -240 right 240 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -200 -500
+   equiv name twfeed1 layer 1 -200 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -120 -500
+   equiv name twfeed2 layer 1 -120 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 -40 -500
+   equiv name twfeed3 layer 1 -40 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 40 -500
+   equiv name twfeed4 layer 1 40 500
+pin name twfeed5 signal TW_PASS_THRU layer 1 120 -500
+   equiv name twfeed5 layer 1 120 500
+pin name twfeed6 signal TW_PASS_THRU layer 1 200 -500
+   equiv name twfeed6 layer 1 200 500
+pin name A signal _11_ layer 1 120 -31
+pin name B signal _10_ layer 1 -120 -70
+pin name S signal _8_ layer 1 -200 -70
+pin name Y signal _1_ layer 1 9 250
+cell 93 XOR2X1_3
+left -280 right 280 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -240 -500
+   equiv name twfeed1 layer 1 -240 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -160 -500
+   equiv name twfeed2 layer 1 -160 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed3 layer 1 -80 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed4 layer 1 0 500
+pin name twfeed5 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed5 layer 1 80 500
+pin name twfeed6 signal TW_PASS_THRU layer 1 160 -500
+   equiv name twfeed6 layer 1 160 500
+pin name twfeed7 signal TW_PASS_THRU layer 1 240 -500
+   equiv name twfeed7 layer 1 240 500
+pin name A signal adder_inst.b_fmtd[1] layer 1 -205 -145
+pin name B signal a_fmtd[1] layer 1 219 -150
+pin name Y signal _13_ layer 1 0 -350
+cell 94 XNOR2X1_4
+left -280 right 280 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -240 -500
+   equiv name twfeed1 layer 1 -240 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -160 -500
+   equiv name twfeed2 layer 1 -160 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed3 layer 1 -80 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed4 layer 1 0 500
+pin name twfeed5 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed5 layer 1 80 500
+pin name twfeed6 signal TW_PASS_THRU layer 1 160 -500
+   equiv name twfeed6 layer 1 160 500
+pin name twfeed7 signal TW_PASS_THRU layer 1 240 -500
+   equiv name twfeed7 layer 1 240 500
+pin name A signal _13_ layer 1 -105 -180
+pin name B signal _4_ layer 1 219 -150
+pin name Y signal adder_inst.full_sum[1] layer 1 25 -250
+cell 95 NAND2X1_23
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal adder_inst.b_fmtd[2] layer 1 -80 -170
+pin name B signal a_fmtd[2] layer 1 80 70
+pin name Y signal _14_ layer 1 50 -340
+cell 96 NAND2X1_24
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal _14_ layer 1 -80 -170
+pin name B signal _7_ layer 1 80 70
+pin name Y signal _15_ layer 1 50 -340
+cell 97 XNOR2X1_5
+left -280 right 280 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -240 -500
+   equiv name twfeed1 layer 1 -240 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -160 -500
+   equiv name twfeed2 layer 1 -160 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed3 layer 1 -80 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed4 layer 1 0 500
+pin name twfeed5 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed5 layer 1 80 500
+pin name twfeed6 signal TW_PASS_THRU layer 1 160 -500
+   equiv name twfeed6 layer 1 160 500
+pin name twfeed7 signal TW_PASS_THRU layer 1 240 -500
+   equiv name twfeed7 layer 1 240 500
+pin name A signal _6_ layer 1 -105 -180
+pin name B signal _15_ layer 1 219 -150
+pin name Y signal adder_inst.full_sum[2] layer 1 25 -250
+cell 98 XOR2X1_4
+left -280 right 280 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -240 -500
+   equiv name twfeed1 layer 1 -240 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 -160 -500
+   equiv name twfeed2 layer 1 -160 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed3 layer 1 -80 500
+pin name twfeed4 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed4 layer 1 0 500
+pin name twfeed5 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed5 layer 1 80 500
+pin name twfeed6 signal TW_PASS_THRU layer 1 160 -500
+   equiv name twfeed6 layer 1 160 500
+pin name twfeed7 signal TW_PASS_THRU layer 1 240 -500
+   equiv name twfeed7 layer 1 240 500
+pin name A signal adder_inst.b_fmtd[0] layer 1 -205 -145
+pin name B signal a_fmtd[0] layer 1 219 -150
+pin name Y signal adder_inst.full_sum[0] layer 1 0 -350
+cell 99 BUFX2_6
+left -120 right 120 bottom -500 top 500
+pin name twfeed1 signal TW_PASS_THRU layer 1 -80 -500
+   equiv name twfeed1 layer 1 -80 500
+pin name twfeed2 signal TW_PASS_THRU layer 1 0 -500
+   equiv name twfeed2 layer 1 0 500
+pin name twfeed3 signal TW_PASS_THRU layer 1 80 -500
+   equiv name twfeed3 layer 1 80 500
+pin name A signal gnd layer 1 -80 -70
+pin name Y signal adder_inst.full_sum[4] layer 1 85 0
+pad 1 name twpin_op_code
+corners 4 -40 -50 -40 50 40 50 40 -50
+pin name op_code signal op_code layer 1 0 0
+
+pad 2 name twpin_a[0]
+corners 4 -40 -50 -40 50 40 50 40 -50
+pin name a[0] signal a[0] layer 1 0 0
+
+pad 3 name twpin_a[1]
+corners 4 -40 -50 -40 50 40 50 40 -50
+pin name a[1] signal a[1] layer 1 0 0
+
+pad 4 name twpin_a[2]
+corners 4 -40 -50 -40 50 40 50 40 -50
+pin name a[2] signal a[2] layer 1 0 0
+
+pad 5 name twpin_a[3]
+corners 4 -40 -50 -40 50 40 50 40 -50
+pin name a[3] signal a[3] layer 1 0 0
+
+pad 6 name twpin_b[0]
+corners 4 -40 -50 -40 50 40 50 40 -50
+pin name b[0] signal b[0] layer 1 0 0
+
+pad 7 name twpin_b[1]
+corners 4 -40 -50 -40 50 40 50 40 -50
+pin name b[1] signal b[1] layer 1 0 0
+
+pad 8 name twpin_b[2]
+corners 4 -40 -50 -40 50 40 50 40 -50
+pin name b[2] signal b[2] layer 1 0 0
+
+pad 9 name twpin_b[3]
+corners 4 -40 -50 -40 50 40 50 40 -50
+pin name b[3] signal b[3] layer 1 0 0
+
+pad 10 name twpin_a_signed
+corners 4 -40 -50 -40 50 40 50 40 -50
+pin name a_signed signal a_signed layer 1 0 0
+
+pad 11 name twpin_b_signed
+corners 4 -40 -50 -40 50 40 50 40 -50
+pin name b_signed signal b_signed layer 1 0 0
+
+pad 12 name twpin_overflow
+corners 4 -40 -50 -40 50 40 50 40 -50
+pin name overflow signal overflow layer 1 0 0
+
+pad 13 name twpin_alu_out[0]
+corners 4 -40 -50 -40 50 40 50 40 -50
+pin name alu_out[0] signal alu_out[0] layer 1 0 0
+
+pad 14 name twpin_alu_out[1]
+corners 4 -40 -50 -40 50 40 50 40 -50
+pin name alu_out[1] signal alu_out[1] layer 1 0 0
+
+pad 15 name twpin_alu_out[2]
+corners 4 -40 -50 -40 50 40 50 40 -50
+pin name alu_out[2] signal alu_out[2] layer 1 0 0
+
+pad 16 name twpin_alu_out[3]
+corners 4 -40 -50 -40 50 40 50 40 -50
+pin name alu_out[3] signal alu_out[3] layer 1 0 0
+
